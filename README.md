@@ -1,5 +1,8 @@
-# job-appl-agent 2026-12-27
+# job-appl-agent 
 
+2026-12-27
+
+* https://fkhafizov.github.io/job-appl-agent/
 
 ```
 …or create a new repository on the command line
